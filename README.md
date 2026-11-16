@@ -1,6 +1,6 @@
 # Chechen Latin Script
 
-**Version:** 2.0  
+**Version:** 2.1  
 **Last updated:** November 2026
 
 ## 📌 Description
@@ -21,6 +21,7 @@ The **Chechen Latin Script** project, a subproject of LinguaCE, is a browser ext
 - **No personal data is collected.**
 - The extension stores your settings and draft text **locally** (`storage.sync` / `storage.local`).
 - The extension makes no network requests of its own and contains no analytics, ads or trackers.
+- The website version converts text in your browser (never sent); it may count anonymous visits (no cookies, no personal data), honouring "Do Not Track".
 - The full privacy policy (French / English) is here: [privacy-policy.html](privacy-policy.html).
 
 ## 📬 Contact
