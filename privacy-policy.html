@@ -1,270 +1,240 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Règles de confidentialité – Chechen Latin Script</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      font-family: "Segoe UI", Tahoma, sans-serif;
-      background-color: #f5f5f5;
-      color: #333;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 40px 20px;
-    }
-    h1, h2 {
-      color: #2c3e50;
-    }
-    h1 {
-      font-size: 28px;
-      margin-bottom: 10px;
-    }
-    h2 {
-      font-size: 20px;
-      margin-top: 30px;
-    }
-    p, li {
-      line-height: 1.6;
-    }
-    p {
-      margin-bottom: 16px;
-    }
-    ul {
-      padding-left: 20px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 20px;
-      background-color: #fff;
-      box-shadow: 0 0 5px rgba(0,0,0,0.05);
-    }
-    th, td {
-      padding: 12px 16px;
-      border: 1px solid #ddd;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background-color: #f0f0f0;
-    }
-    .footer {
-      margin-top: 40px;
-      font-size: 14px;
-      color: #666;
-      text-align: center;
-    }
-    .lang-toggle {
-      text-align: right;
-      margin-bottom: 20px;
-    }
-    button {
-      padding: 6px 12px;
-      border: none;
-      background-color: #4CAF50;
-      color: white;
-      border-radius: 4px;
-      cursor: pointer;
-    }
-    .lang-content {
-      display: none;
-    }
-    .lang-content.active {
-      display: block;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Politique de confidentialité – Chechen Latin Script</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --fond: #f4f1e8; --carte: #fff; --texte: #1b1e16; --texte2: #55594c; --bord: #dcd8ca; --vert: #2b7d12; }
+  @media (prefers-color-scheme: dark) { :root { --fond: #14170f; --carte: #1f231a; --texte: #eef0e6; --texte2: #b9bdae; --bord: #3a4032; --vert: #86d35f; } }
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; background: var(--fond); color: var(--texte); max-width: 780px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; } h2 { font-size: 20px; margin: 34px 0 8px; }
+  a { color: var(--vert); } .date { color: var(--texte2); margin: 0 0 20px; }
+  .bref { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 14px 20px; }
+  li { margin: 5px 0; } .defile { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: var(--carte); } th, td { border: 1px solid var(--bord); padding: 9px 12px; text-align: left; vertical-align: top; }
+  .langues { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 18px; }
+  .langues button { font: inherit; padding: 6px 14px; border: 1px solid var(--vert); border-radius: 999px; background: none; color: var(--vert); cursor: pointer; } .langues button[aria-pressed="true"] { background: var(--vert); color: var(--fond); }
+</style>
 </head>
 <body>
+<div class="langues"><button type="button" data-l="fr" aria-pressed="true">Français</button><button type="button" data-l="en" aria-pressed="false">English</button></div>
 
-  <div class="lang-toggle">
-    <button onclick="toggleLanguage('fr')">Français</button>
-    <button onclick="toggleLanguage('en')">English</button>
-  </div>
+<main id="fr">
+<h1>Politique de confidentialité de Chechen Latin Script</h1>
+<p class="date">Version 3.0, décembre 2026. Extension de navigateur et site web, un projet de LinguaCE.</p>
 
-  <!-- FRANÇAIS -->
-  <div id="fr" class="lang-content active">
-    <h1>Règles de confidentialité</h1>
-    <p><strong>Extension :</strong> Chechen Latin Script (Chrome et Firefox)<br>
-       <strong>Version :</strong> 2.1<br>
-       <strong>Dernière mise à jour :</strong> novembre 2026</p>
+<div class="bref">
+<p><strong>En bref</strong></p>
+<ul>
+  <li>Sur le site et à partir de la version 3.0 de l’extension, le texte à convertir est <strong>envoyé au serveur de LinguaCE</strong>, et seulement <strong>si vous donnez votre accord</strong>.</li>
+  <li>Vos textes servent à faire la conversion. Ils ne sont <strong>ni conservés, ni vendus, ni lus par nous, ni utilisés pour la publicité</strong>.</li>
+  <li>Il n’y a pas de compte, pas de publicité et pas de traceur publicitaire.</li>
+  <li>Dans l’extension, un court résumé d’utilisation peut nous être envoyé chaque semaine, seulement si vous cochez une case séparée. Elle est décochée au départ.</li>
+</ul>
+</div>
 
-    <h2>1. Objectif unique</h2>
-    <p>L’extension <strong>Chechen Latin Script</strong>, un sous-projet de LinguaCE, a un seul objectif :</p>
-    <p>➡️ <strong>Translittérer le texte tchétchène en écriture cyrillique vers l’alphabet latin de 1992</strong>, sur les pages web visitées par l’utilisateur et dans la fenêtre de l’extension.</p>
+<h2>1. À quoi sert l’extension</h2>
+<p>Chechen Latin Script a un seul but : convertir le texte tchétchène entre l’alphabet cyrillique et l’alphabet latin de 1992, dans les pages web, dans la fenêtre de l’extension et dans les images.</p>
 
-    <h2>2. En bref</h2>
-    <ul>
-      <li>L’extension <strong>ne collecte aucune donnée personnelle</strong>, n’a <strong>ni publicité ni traceur</strong> et <strong>n’envoie rien à un serveur</strong>.</li>
-      <li>Tout est traité <strong>localement dans votre navigateur</strong>.</li>
-      <li>La seule façon pour qu’une information parvienne à l’équipe du projet est le <strong>formulaire de retour facultatif</strong> (voir section 7), et seulement si <strong>vous</strong> choisissez de l’ouvrir et de l’envoyer.</li>
-      <li>Aucun compte ni identifiant utilisateur n’est requis.</li>
-    </ul>
+<h2>2. Quelle version avez-vous ?</h2>
+<ul>
+  <li><strong>Extension 3.0 et suivantes</strong> : la conversion est faite par notre serveur, avec votre accord. Les sections 3 à 6 parlent de cette version.</li>
+  <li><strong>Extension 2.9 et précédentes</strong> : la conversion est faite dans votre navigateur. L’extension n’envoie pas vos textes.</li>
+  <li><strong>Site web</strong> : la conversion est faite par le même serveur, avec votre accord. Voir la section 10.</li>
+</ul>
 
-    <h2>3. Ce que l’extension lit</h2>
-    <p>Pour convertir le texte, l’extension lit le texte des pages que vous visitez et celui que vous saisissez ou sélectionnez dans l’extension. Ce texte est converti sur votre appareil. Il n’est <strong>pas conservé</strong> (hormis le brouillon décrit ci-dessous) et <strong>n’est transmis nulle part</strong>. L’extension s’exécute sur tous les sites (<code>&lt;all_urls&gt;</code>), car du tchétchène en cyrillique peut apparaître sur n’importe quel site.</p>
+<h2>3. Ce qui est envoyé au serveur</h2>
+<p>Rien n’est envoyé avant votre accord. Sans lui, la conversion ne fonctionne pas. Après votre accord, l’extension envoie :</p>
+<ul>
+  <li>le texte que vous écrivez ou collez dans l’extension, et le texte lu dans vos images ;</li>
+  <li>le texte que vous sélectionnez, quand vous demandez de le convertir ;</li>
+  <li>le texte d’une page, quand vous demandez de la convertir ;</li>
+  <li><strong>en mode automatique</strong>, si vous l’activez : le texte de chaque page tchétchène que vous ouvrez, <strong>y compris les pages privées comme les messages</strong>. Vous pouvez couper ce mode, ou désactiver l’extension sur un site.</li>
+</ul>
+<p>Un texte peut contenir des informations personnelles, sur vous ou sur d’autres personnes. N’envoyez pas un texte que vous voulez garder secret. L’envoi est chiffré (HTTPS).</p>
+<p><strong>Ne sont jamais envoyés à notre serveur :</strong> vos mots de passe, ce que vous tapez dans les champs des sites (sauf si vous le sélectionnez et demandez de le convertir), vos images elles-mêmes (elles sont lues sur votre appareil) et l’adresse des pages que vous visitez.</p>
 
-    <h2>4. Ce qui est enregistré sur votre appareil</h2>
-    <table>
-      <tr><th>Donnée</th><th>Où</th><th>Pourquoi</th></tr>
-      <tr><td>Vos réglages : langue de l’interface, translittération automatique activée ou non, barre de sélection activée ou non</td><td>Stockage synchronisé du navigateur (<code>storage.sync</code>). Il n’est synchronisé entre vos appareils <strong>que si</strong> la synchronisation de votre navigateur est activée (Chrome Sync / Firefox Sync).</td><td>Mémoriser vos préférences</td></tr>
-      <tr><td>Le brouillon saisi dans la zone de texte et le choix de l’affichage élargi</td><td>Stockage local de votre appareil (<code>storage.local</code>)</td><td>Ne pas perdre votre texte quand la fenêtre se ferme</td></tr>
-    </table>
-    <p>Vous pouvez effacer ces données à tout moment (vider la zone de texte, réinitialiser ou désinstaller l’extension). Elles ne sont jamais partagées.</p>
+<h2>4. Ce que le serveur garde</h2>
+<div class="defile"><table>
+  <tr><th>Donnée</th><th>Pourquoi</th><th>Combien de temps</th></tr>
+  <tr><td>Votre texte</td><td>Faire la conversion</td><td>Le temps du calcul. Il n’est ni enregistré ni écrit dans un journal.</td></tr>
+  <tr><td>Une empreinte brouillée de votre adresse Internet, différente chaque jour, et un nombre de caractères</td><td>Éviter les abus</td><td>Quelques jours au plus</td></tr>
+  <tr><td>Des totaux par jour : nombre de connexions, de demandes, de caractères et de pannes</td><td>Savoir si le service fonctionne et tient la charge</td><td>Sans limite. Ces totaux ne concernent aucune personne en particulier.</td></tr>
+  <tr><td>Les données techniques de la connexion (comme l’adresse Internet), vues par notre hébergeur</td><td>Faire fonctionner et protéger le serveur</td><td>Selon les règles de l’hébergeur</td></tr>
+</table></div>
 
-    <h2>5. Presse-papiers</h2>
-    <p>Quand vous cliquez sur <strong>Copier</strong>, l’extension écrit le texte converti dans votre presse-papiers. Elle ne le lit jamais.</p>
+<h2>5. Le résumé facultatif</h2>
+<p>Sur la page « Données envoyées », une case décochée au départ permet de nous envoyer une fois par semaine un court résumé. Il sert à vérifier que la conversion fonctionne bien et à l’améliorer. Il contient seulement :</p>
+<ul>
+  <li>la semaine, la version de l’extension, le navigateur et la langue choisie ;</li>
+  <li>les fonctions utilisées et les pannes rencontrées, avec des nombres arrondis (« 1-2 », « 3-9 », « 10+ ») ;</li>
+  <li>le nombre de jours d’utilisation et l’ancienneté, arrondis eux aussi.</li>
+</ul>
+<p>Il ne contient ni texte, ni adresse de page, ni nom ou identifiant. Vous pouvez voir exactement ce qui sera envoyé. À son arrivée, le résumé est ajouté à des totaux et n’est pas gardé séparément. Tout fonctionne pareil sans lui. Si vous décochez la case, l’envoi s’arrête et ce qui était compté sur votre appareil est effacé. Un résumé déjà envoyé ne peut plus être retiré, car rien ne le relie à vous.</p>
 
-    <h2>6. Autorisations et pourquoi</h2>
-    <ul>
-      <li><strong>storage</strong> : enregistrer les réglages et le brouillon décrits ci-dessus.</li>
-      <li><strong>contextMenus</strong> : ajouter « Translittérer la page », « Réinitialiser » et la translittération automatique au menu clic droit.</li>
-      <li><strong>sidePanel</strong> (Chrome) : ouvrir l’extension dans le panneau latéral quand vous cliquez sur le bouton d’agrandissement. (Firefox utilise sa propre barre latérale, sans autorisation supplémentaire.)</li>
-      <li><strong>Accès à tous les sites</strong> : exécuter la conversion sur les pages contenant du tchétchène. Le contenu des pages n’est traité que localement.</li>
-    </ul>
+<h2>6. Ce qui reste sur votre appareil</h2>
+<ul>
+  <li><strong>Vos réglages</strong> : langue, thème, mode automatique, menu de sélection et liste des sites où vous avez désactivé l’extension. Si la synchronisation de votre navigateur est activée, il les copie sur vos autres appareils.</li>
+  <li><strong>Votre travail</strong> : le brouillon de la zone de texte, un texte envoyé depuis le menu clic droit jusqu’à son affichage, et la disposition de la fenêtre.</li>
+  <li><strong>Vos choix</strong> sur l’envoi des données et, si vous avez coché la case, le résumé en préparation.</li>
+</ul>
+<p>Désinstaller l’extension supprime ces données de l’appareil. L’extension écrit dans le presse-papiers quand vous copiez un résultat. Elle lit une image du presse-papiers seulement si vous la collez.</p>
 
-    <h2>7. Formulaire de retour (facultatif)</h2>
-    <p>L’extension contient un bouton <strong>« Djaxaiyta » / « Signaler »</strong> et un lien <strong>« Ġalat djaxaiyta » / « Signaler un problème »</strong>. Ils ouvrent seulement un formulaire de retour (hébergé sur Google Forms) dans un nouvel onglet. <strong>L’extension elle-même n’envoie rien.</strong></p>
-    <ul>
-      <li>Le formulaire peut être prérempli avec le texte sélectionné, le résultat produit par l’extension et la version de l’extension, pour vous éviter de les retaper. Vous voyez tout avant de décider, et vous pouvez modifier ou effacer.</li>
-      <li>Comme le texte prérempli fait partie de l’adresse web qui ouvre le formulaire, il parvient aux serveurs de Google au chargement de la page, comme pour tout lien que vous ouvrez. <strong>Il n’est enregistré comme retour que si vous cliquez sur « Envoyer »</strong>, et vous pouvez fermer l’onglet sans rien envoyer. Par prudence, 300 caractères au maximum du texte source et du résultat sont préremplis.</li>
-      <li>Indiquer un pseudo ou une adresse e-mail est facultatif. Une adresse e-mail n’est utilisée que pour vous répondre.</li>
-      <li>Les retours envoyés sont reçus par l’équipe du projet via Google Forms et soumis à la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>. Ils servent uniquement à améliorer la translittération et corriger les bugs, et ne sont ni vendus ni partagés avec des tiers.</li>
-      <li>Vous pouvez demander la suppression de votre retour à tout moment (voir Contact).</li>
-    </ul>
+<h2>7. Formulaires et partage</h2>
+<ul>
+  <li><strong>« Signaler »</strong> ouvre un formulaire Google. Il peut être rempli d’avance avec le texte et le résultat (300 caractères au plus chacun) et la version. Google reçoit ces informations dès l’ouverture de la page. Nous les recevons seulement si vous cliquez sur « Envoyer ». Le pseudo et l’e-mail sont facultatifs.</li>
+  <li><strong>« Votre avis »</strong> ouvre une enquête Google facultative, sans nom et sans compte obligatoire.</li>
+  <li><strong>Après la désinstallation</strong>, votre navigateur ouvre une page Google avec une question facultative. Vous pouvez la fermer.</li>
+  <li><strong>« Partager »</strong> ouvre le service que vous choisissez avec le texte converti. Rien n’est publié sans vous, mais ce service reçoit le texte à l’ouverture de sa page.</li>
+</ul>
+<p>Les réponses aux formulaires servent à corriger et à améliorer la conversion. Nous les gardons deux ans au plus. La <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a> s’applique aussi à ses pages.</p>
 
-    <h2>8. Version web (site)</h2>
-    <p>Le site web du convertisseur, qui utilise le même moteur que l’extension, fonctionne de la même façon : <strong>le texte saisi est converti dans votre navigateur et n’est jamais envoyé</strong>. Le site peut mémoriser dans le stockage local de votre navigateur votre langue, votre brouillon et l’état de la palette de lettres ; vous pouvez les effacer en supprimant les données du site.</p>
-    <ul>
-      <li><strong>Mesure d’audience anonyme (facultative, selon la configuration du site) :</strong> le site peut utiliser <a href="https://www.goatcounter.com">GoatCounter</a>, un outil de statistiques sans cookie et sans suivi publicitaire, pour compter les visites. Sont enregistrés : la page visitée, le pays (déduit de l’adresse IP, que GoatCounter ne conserve pas d’après sa documentation), le type de navigateur et d’appareil, la langue du navigateur, la taille de l’écran et le site d’origine de la visite. <strong>Votre texte n’en fait jamais partie.</strong> Ces chiffres servent uniquement à savoir combien de personnes utilisent le site et depuis quels pays.</li>
-      <li>Les réglages « Ne pas me suivre » (DNT) et « Global Privacy Control » de votre navigateur sont respectés : dans ce cas, aucune visite n’est comptée.</li>
-      <li>Le bouton « Signaler » du site fonctionne comme celui de l’extension (section 7).</li>
-    </ul>
+<h2>8. Qui reçoit des données</h2>
+<ul>
+  <li><strong>Supabase</strong> héberge notre serveur, sur l’infrastructure d’Amazon Web Services. La base de données est en Irlande. La conversion est faite en général dans la région la plus proche de vous : si vous êtes hors de l’Union européenne, votre texte peut donc être traité hors de l’Union européenne.</li>
+  <li><strong>Google</strong> héberge les formulaires, si vous les ouvrez.</li>
+  <li><strong>GitHub</strong> héberge le site web, et <strong>GoatCounter</strong> compte ses visites (section 10).</li>
+</ul>
+<p>Nous ne vendons et ne louons aucune donnée. Nous ne la donnons à personne d’autre, sauf si la loi nous y oblige.</p>
+<p>L’utilisation des informations reçues par l’extension respecte les règles du Chrome Web Store sur les données des utilisateurs (Chrome Web Store User Data Policy), y compris les exigences d’utilisation limitée (Limited Use).</p>
 
-    <h2>9. Aucun tiers</h2>
-    <p>L’extension n’utilise aucun service d’analyse, de publicité ou de suivi, et ne fait aucune requête réseau de son propre chef. Elle charge uniquement ses propres fichiers intégrés.</p>
+<h2>9. Vos droits</h2>
+<p>Vous pouvez retirer votre accord à tout moment dans « À propos », « Données envoyées ». La conversion s’arrête alors.</p>
+<p>Nous nous appuyons sur votre accord pour convertir vos textes, recevoir le résumé et lire vos réponses aux formulaires, et sur notre intérêt légitime à protéger le service pour la limite contre les abus.</p>
+<p>Vous pouvez demander à voir, corriger ou supprimer vos données en écrivant à <a href="mailto:linguachechen@gmail.com">linguachechen@gmail.com</a>. Comme nous ne gardons ni vos textes ni d’identifiant, nous ne pouvons en général retrouver que les réponses aux formulaires, si vous nous aidez à les reconnaître. Si vous vivez dans l’Union européenne, vous pouvez aussi vous adresser à l’autorité de protection des données de votre pays (en France, la <a href="https://www.cnil.fr">CNIL</a>).</p>
 
-    <h2>10. Enfants</h2>
-    <p>L’extension ne s’adresse pas aux enfants et ne collecte sciemment aucune information auprès de qui que ce soit.</p>
+<h2>10. Le site web</h2>
+<p>Avec votre accord, le site envoie à notre serveur le texte que vous écrivez ou collez, et rien d’autre. Les sections 4 et 8 valent aussi pour lui. Vous pouvez changer d’avis avec « Données envoyées », en bas de la page. Il n’envoie pas de résumé d’utilisation.</p>
+<p>Il garde sur votre appareil votre choix, votre langue, votre brouillon et vos réglages d’affichage. Il est hébergé par GitHub, qui voit les données techniques de la connexion (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">sa politique</a>).</p>
+<p>Il compte les visites avec <a href="https://www.goatcounter.com">GoatCounter</a>, sans cookie : page visitée, pays, type de navigateur et d’appareil, langue, taille de l’écran et site d’origine. Votre texte n’en fait jamais partie. Aucune visite n’est comptée si votre navigateur demande de ne pas être suivi (« Do Not Track » ou « Global Privacy Control »).</p>
 
-    <h2>11. Modifications</h2>
-    <p>Si cette politique change, la date et la version ci-dessus seront mises à jour, et les changements importants seront mentionnés dans les notes de version de l’extension.</p>
+<h2>11. Pourquoi ces autorisations</h2>
+<ul>
+  <li><strong>Accès à tous les sites</strong> : du tchétchène peut se trouver sur n’importe quel site.</li>
+  <li><strong>storage</strong> : garder vos réglages et votre brouillon.</li>
+  <li><strong>contextMenus</strong> : ajouter les commandes au menu clic droit.</li>
+  <li><strong>sidePanel</strong> : ouvrir l’extension dans le panneau latéral.</li>
+</ul>
 
-    <h2>12. Contact</h2>
-    <p>Pour toute question, retour ou demande de suppression :<br>
-    📧 <strong>linguachechen@gmail.com</strong></p>
+<h2>12. Enfants</h2>
+<p>L’extension ne s’adresse pas spécialement aux enfants et ne demande pas l’âge. Un enfant doit demander à un parent avant d’accepter l’envoi de ses textes ou de répondre à un formulaire.</p>
 
-    <h2>13. Licence</h2>
-    <p>L’extension est open source sous licence Apache 2.0 (© LinguaCE).</p>
+<h2>13. Changements et contact</h2>
+<p>Si cette politique change, la version et la date en haut de la page changent aussi. Si nous voulons envoyer de nouvelles données, l’extension vous préviendra et vous redemandera votre accord.</p>
+<p>Responsable : LinguaCE. Contact : <a href="mailto:linguachechen@gmail.com">linguachechen@gmail.com</a></p>
+</main>
 
-    <h2>Résumé rapide</h2>
-    <table>
-      <tr><th>Élément</th><th>Politique</th></tr>
-      <tr><td>Données collectées</td><td>Aucune</td></tr>
-      <tr><td>Données stockées</td><td>Réglages et brouillon, sur votre appareil uniquement</td></tr>
-      <tr><td>Envoi de données par l’extension</td><td>Aucun</td></tr>
-      <tr><td>Formulaire de retour</td><td>Facultatif, ouvert par vous, envoyé par vous (Google Forms)</td></tr>
-      <tr><td>Publicité / Suivi</td><td>Aucun (extension) ; compteur anonyme de visites facultatif sur le site, sans cookie</td></tr>
-      <tr><td>Accès au contenu des pages</td><td>Oui, pour la translittération locale uniquement</td></tr>
-      <tr><td>Objectif</td><td>Translittération du texte tchétchène</td></tr>
-    </table>
-  </div>
+<main id="en" lang="en" hidden>
+<h1>Chechen Latin Script Privacy Policy</h1>
+<p class="date">Version 3.0, December 2026. Browser extension and website, a LinguaCE project.</p>
 
-  <!-- ENGLISH -->
-  <div id="en" class="lang-content">
-    <h1>Privacy Policy</h1>
-    <p><strong>Extension:</strong> Chechen Latin Script (Chrome and Firefox)<br>
-       <strong>Version:</strong> 2.1<br>
-       <strong>Last updated:</strong> November 2026</p>
+<div class="bref">
+<p><strong>In short</strong></p>
+<ul>
+  <li>On the website and from version 3.0 of the extension, the text to convert is <strong>sent to the LinguaCE server</strong>, and only <strong>if you agree</strong>.</li>
+  <li>Your texts are used to make the conversion. They are <strong>not stored, sold, read by us or used for advertising</strong>.</li>
+  <li>There is no account, no advertising and no advertising tracker.</li>
+  <li>In the extension, a short usage summary can be sent to us each week, only if you tick a separate box. It is off by default.</li>
+</ul>
+</div>
 
-    <h2>1. Single Purpose</h2>
-    <p>The <strong>Chechen Latin Script</strong> extension, a subproject of LinguaCE, has one sole purpose:</p>
-    <p>➡️ <strong>Transliterate Chechen text written in Cyrillic script into the 1992 Latin alphabet</strong>, on web pages visited by the user and in the extension's own window.</p>
+<h2>1. What the extension is for</h2>
+<p>Chechen Latin Script has a single purpose: converting Chechen text between the Cyrillic alphabet and the 1992 Latin alphabet, in web pages, in the extension window and in images.</p>
 
-    <h2>2. In Short</h2>
-    <ul>
-      <li>The extension <strong>collects no personal data</strong>, has <strong>no ads and no trackers</strong>, and <strong>sends nothing to any server</strong>.</li>
-      <li>Everything is processed <strong>locally in your browser</strong>.</li>
-      <li>The only way information can reach the project team is the <strong>optional feedback form</strong> (see section 7), and only if <strong>you</strong> choose to open it and click "Submit".</li>
-      <li>No account or user ID is required.</li>
-    </ul>
+<h2>2. Which version do you have?</h2>
+<ul>
+  <li><strong>Extension 3.0 and later</strong>: the conversion is made by our server, with your agreement. Sections 3 to 6 are about this version.</li>
+  <li><strong>Extension 2.9 and earlier</strong>: the conversion is made in your browser. The extension does not send your texts.</li>
+  <li><strong>Website</strong>: the conversion is made by the same server, with your agreement. See section 10.</li>
+</ul>
 
-    <h2>3. What the Extension Reads</h2>
-    <p>To convert text, the extension reads the text of the web pages you visit, and the text you type or select in the extension. This text is converted on your device. It is <strong>not stored</strong> (apart from the draft described below) and <strong>not transmitted</strong> anywhere. The extension runs on all sites (<code>&lt;all_urls&gt;</code>) because Chechen text in Cyrillic can appear on any website.</p>
+<h2>3. What is sent to the server</h2>
+<p>Nothing is sent before you agree. Without your agreement, the conversion does not work. Once you agree, the extension sends:</p>
+<ul>
+  <li>the text you type or paste in the extension, and the text read in your images;</li>
+  <li>the text you select, when you ask to convert it;</li>
+  <li>the text of a page, when you ask to convert it;</li>
+  <li><strong>in automatic mode</strong>, if you turn it on: the text of every Chechen page you open, <strong>including private pages such as messages</strong>. You can turn this mode off, or disable the extension on a site.</li>
+</ul>
+<p>A text can contain personal information about you or other people. Do not send a text you want to keep secret. Texts are sent encrypted (HTTPS).</p>
+<p><strong>Never sent to our server:</strong> your passwords, what you type in the fields of web pages (unless you select it and ask to convert it), your images themselves (they are read on your device) and the address of the pages you visit.</p>
 
-    <h2>4. What Is Stored on Your Device</h2>
-    <table>
-      <tr><th>Data</th><th>Where</th><th>Purpose</th></tr>
-      <tr><td>Your settings: interface language, automatic transliteration on/off, selection bar on/off</td><td>Browser sync storage (<code>storage.sync</code>). It is synchronised between your devices <strong>only if</strong> you have browser sync turned on (Chrome Sync / Firefox Sync).</td><td>Remember your preferences</td></tr>
-      <tr><td>The draft text you typed in the extension's text box, and the choice of the widened view</td><td>Local storage on your device (<code>storage.local</code>)</td><td>Keep your text if the popup closes</td></tr>
-    </table>
-    <p>You can remove this data at any time by clearing the text box, resetting the extension, or uninstalling it. It is never shared.</p>
+<h2>4. What the server keeps</h2>
+<div class="defile"><table>
+  <tr><th>Data</th><th>Why</th><th>How long</th></tr>
+  <tr><td>Your text</td><td>Making the conversion</td><td>Only during the calculation. It is not stored or written to a log.</td></tr>
+  <tr><td>A scrambled fingerprint of your Internet address, different every day, and a number of characters</td><td>Preventing abuse</td><td>A few days at most</td></tr>
+  <tr><td>Daily totals: number of connections, requests, characters and failures</td><td>Knowing whether the service works and copes with demand</td><td>No limit. These totals are not about any particular person.</td></tr>
+  <tr><td>Technical connection data (such as the Internet address), seen by our hosting provider</td><td>Running and protecting the server</td><td>According to the provider’s rules</td></tr>
+</table></div>
 
-    <h2>5. Clipboard</h2>
-    <p>When you click <strong>Copy</strong>, the extension writes the converted text to your clipboard. It never reads your clipboard.</p>
+<h2>5. The optional summary</h2>
+<p>On the “Data sent” page, a box that is off by default lets you send us a short summary once a week. It is used to check that the conversion works well and to improve it. It contains only:</p>
+<ul>
+  <li>the week, the extension version, the browser and the chosen language;</li>
+  <li>the functions used and the failures met, with rounded numbers (“1-2”, “3-9”, “10+”);</li>
+  <li>the number of days of use and how long you have been taking part, also rounded.</li>
+</ul>
+<p>It contains no text, no page address, no name and no identifier. You can see exactly what will be sent. On arrival, the summary is added to totals and is not kept separately. Everything works the same without it. If you untick the box, sending stops and what was counted on your device is erased. A summary already sent cannot be withdrawn, because nothing links it to you.</p>
 
-    <h2>6. Permissions, and Why</h2>
-    <ul>
-      <li><strong>storage</strong>: save the settings and draft described above.</li>
-      <li><strong>contextMenus</strong>: add "Transliterate the page", "Reset" and "Automatic transliteration" to the right-click menu.</li>
-      <li><strong>sidePanel</strong> (Chrome): open the extension in the browser side panel when you click the expand button. (Firefox uses its own sidebar and needs no extra permission.)</li>
-      <li><strong>Access to all sites</strong>: run the conversion on pages that contain Chechen text. Page content is processed locally only.</li>
-    </ul>
+<h2>6. What stays on your device</h2>
+<ul>
+  <li><strong>Your settings</strong>: language, theme, automatic mode, selection menu and the list of sites where you disabled the extension. If your browser’s sync is on, the browser copies them to your other devices.</li>
+  <li><strong>Your work</strong>: the draft in the text box, a text sent from the right-click menu until it is displayed, and the window layout.</li>
+  <li><strong>Your choices</strong> about sending data and, if you ticked the box, the summary being prepared.</li>
+</ul>
+<p>Uninstalling the extension removes this data from the device. The extension writes to the clipboard when you copy a result. It reads an image from the clipboard only if you paste it.</p>
 
-    <h2>7. Feedback Form (Optional)</h2>
-    <p>The extension contains a <strong>"Djaxaiyta" / "Report"</strong> button and a <strong>"Ġalat djaxaiyta" / "Report a problem"</strong> link. They only open a feedback form (hosted on Google Forms) in a new tab. <strong>Nothing is sent by the extension itself.</strong></p>
-    <ul>
-      <li>The form may be pre-filled with the text you selected, the result the extension produced, and the extension version, so that you do not have to retype them. You see everything before deciding, and you can edit or delete it.</li>
-      <li>Because the pre-filled text is part of the web address that opens the form, it reaches Google's servers when the form page loads, like any link you open. <strong>It is only recorded as feedback if you click "Submit" on the form</strong>, and you can close the tab without sending anything. For privacy, at most 300 characters of source text and of result are pre-filled.</li>
-      <li>Providing a nickname or e-mail address is optional. If you give an e-mail address, it is used only to reply to you.</li>
-      <li>Submitted feedback is received by the project team through Google Forms and is subject to <a href="https://policies.google.com/privacy">Google's privacy policy</a>. It is used only to improve the transliteration and fix bugs. It is not sold or shared with third parties.</li>
-      <li>You may ask us to delete your feedback at any time (see Contact).</li>
-    </ul>
+<h2>7. Forms and sharing</h2>
+<ul>
+  <li><strong>“Report”</strong> opens a Google form. It can be pre-filled with the text and the result (300 characters each at most) and the version. Google receives this information as soon as the page opens. We receive it only if you click “Submit”. The nickname and e-mail address are optional.</li>
+  <li><strong>“Your opinion”</strong> opens an optional Google survey, with no name and no account required.</li>
+  <li><strong>After you uninstall</strong>, your browser opens a Google page with one optional question. You can close it.</li>
+  <li><strong>“Share”</strong> opens the service you choose with the converted text. Nothing is published without you, but that service receives the text when its page opens.</li>
+</ul>
+<p>Answers to the forms are used to correct and improve the conversion. We keep them for two years at most. <a href="https://policies.google.com/privacy">Google’s privacy policy</a> also applies to its pages.</p>
 
-    <h2>8. Web Version (Website)</h2>
-    <p>The converter's website, which uses the same engine as the extension, works the same way: <strong>the text you type is converted in your browser and is never sent</strong>. The site may remember in your browser's local storage your language, your draft and the state of the letters palette; you can erase them by clearing the site's data.</p>
-    <ul>
-      <li><strong>Anonymous audience measurement (optional, depending on the site's configuration):</strong> the site may use <a href="https://www.goatcounter.com">GoatCounter</a>, a statistics tool with no cookies and no advertising tracking, to count visits. What is recorded: the page visited, the country (derived from the IP address, which GoatCounter does not keep according to its documentation), the browser and device type, the browser language, the screen size and the referring site. <strong>Your text is never part of it.</strong> These figures are used only to know how many people use the site and from which countries.</li>
-      <li>Your browser's "Do Not Track" (DNT) and "Global Privacy Control" settings are honoured: in that case, no visit is counted.</li>
-      <li>The site's "Report" button works like the extension's (section 7).</li>
-    </ul>
+<h2>8. Who receives data</h2>
+<ul>
+  <li><strong>Supabase</strong> hosts our server, on Amazon Web Services infrastructure. The database is in Ireland. The conversion is usually made in the region closest to you: if you are outside the European Union, your text may therefore be processed outside the European Union.</li>
+  <li><strong>Google</strong> hosts the forms, if you open them.</li>
+  <li><strong>GitHub</strong> hosts the website, and <strong>GoatCounter</strong> counts its visits (section 10).</li>
+</ul>
+<p>We do not sell or rent any data. We give it to no one else, unless the law requires it.</p>
+<p>The use of information received by the extension adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
 
-    <h2>9. No Third Parties</h2>
-    <p>The extension does not use analytics, advertising or tracking services, and it makes no network requests of its own. It only loads its own bundled files.</p>
+<h2>9. Your rights</h2>
+<p>You can withdraw your agreement at any time in “About”, “Data sent”. The conversion then stops.</p>
+<p>We rely on your consent to convert your texts, receive the summary and read your answers to the forms, and on our legitimate interest in protecting the service for the limit against abuse.</p>
+<p>You can ask to see, correct or delete your data by writing to <a href="mailto:linguachechen@gmail.com">linguachechen@gmail.com</a>. As we keep neither your texts nor any identifier, we can usually find only answers to the forms, if you help us recognise them. If you live in the European Union, you can also contact the data protection authority of your country (in France, the <a href="https://www.cnil.fr">CNIL</a>).</p>
 
-    <h2>10. Children</h2>
-    <p>The extension is not directed to children and does not knowingly collect any information from anyone.</p>
+<h2>10. The website</h2>
+<p>With your agreement, the website sends our server the text you type or paste, and nothing else. Sections 4 and 8 also apply to it. You can change your mind with “Data sent”, at the bottom of the page. It does not send any usage summary.</p>
+<p>It keeps your choice, your language, your draft and your display settings on your device. It is hosted by GitHub, which sees the technical connection data (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">its policy</a>).</p>
+<p>It counts visits with <a href="https://www.goatcounter.com">GoatCounter</a>, without cookies: page visited, country, type of browser and device, language, screen size and referring site. Your text is never part of it. No visit is counted if your browser asks not to be tracked (“Do Not Track” or “Global Privacy Control”).</p>
 
-    <h2>11. Changes to This Policy</h2>
-    <p>If this policy changes, the date and version above will be updated, and significant changes will be mentioned in the extension's release notes.</p>
+<h2>11. Why these permissions</h2>
+<ul>
+  <li><strong>Access to all sites</strong>: Chechen text can be found on any site.</li>
+  <li><strong>storage</strong>: keeping your settings and your draft.</li>
+  <li><strong>contextMenus</strong>: adding the commands to the right-click menu.</li>
+  <li><strong>sidePanel</strong>: opening the extension in the side panel.</li>
+</ul>
 
-    <h2>12. Contact</h2>
-    <p>Questions, feedback or deletion requests:<br>
-    📧 <strong>linguachechen@gmail.com</strong></p>
+<h2>12. Children</h2>
+<p>The extension is not aimed specially at children and does not ask for age. A child should ask a parent before agreeing to send texts or answering a form.</p>
 
-    <h2>13. License</h2>
-    <p>The extension is open source under the Apache License 2.0 (© LinguaCE).</p>
+<h2>13. Changes and contact</h2>
+<p>If this policy changes, the version and date at the top of the page change too. If we want to send new data, the extension will tell you and ask for your agreement again.</p>
+<p>Controller: LinguaCE. Contact: <a href="mailto:linguachechen@gmail.com">linguachechen@gmail.com</a></p>
+</main>
 
-    <h2>Quick Summary</h2>
-    <table>
-      <tr><th>Item</th><th>Policy</th></tr>
-      <tr><td>Data collected</td><td>None</td></tr>
-      <tr><td>Data stored</td><td>Settings and draft, on your device only</td></tr>
-      <tr><td>Data sent by the extension</td><td>None</td></tr>
-      <tr><td>Feedback form</td><td>Optional, opened by you, submitted by you (Google Forms)</td></tr>
-      <tr><td>Ads / Tracking</td><td>None (extension); optional anonymous visit counter on the website, no cookies</td></tr>
-      <tr><td>Page content access</td><td>Yes, for local transliteration only</td></tr>
-      <tr><td>Purpose</td><td>Transliteration of Chechen text</td></tr>
-    </table>
-  </div>
-
-  <script>
-    function toggleLanguage(lang) {
-      document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
-      document.getElementById(lang).classList.add('active');
-      document.documentElement.lang = lang;
-    }
-  </script>
-
+<script>
+  var TITRES = { fr: 'Politique de confidentialité – Chechen Latin Script', en: 'Privacy Policy – Chechen Latin Script' };
+  function choisir(l) { ['fr', 'en'].forEach(function (x) { document.getElementById(x).hidden = x !== l; document.querySelector('[data-l="' + x + '"]').setAttribute('aria-pressed', x === l); }); document.documentElement.lang = l; document.title = TITRES[l]; }
+  document.querySelectorAll('[data-l]').forEach(function (b) { b.addEventListener('click', function () { choisir(b.dataset.l); }); });
+  choisir(location.hash === '#en' || (location.hash !== '#fr' && !/^fr/i.test(navigator.language)) ? 'en' : 'fr');
+</script>
 </body>
 </html>
